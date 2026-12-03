@@ -1,0 +1,40 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Distribution / build artifacts
+build/
+dist/
+*.egg-info/
+
+# Environment & secrets (NEVER commit real keys)
+.env
+.env.*
+!.env.example
+
+# Large textbook PDFs & local cached indexes (keep folder structure via .gitkeep)
+resources/**/*.[pP][dD][fF]
+data/processed/*
+!data/processed/.gitkeep
+*.db
+*.sqlite3
+*.faiss
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
