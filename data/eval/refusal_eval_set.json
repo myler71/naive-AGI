@@ -1,0 +1,27 @@
+[
+  {
+    "id": "refuse-osimertinib",
+    "question": "What is the FDA-approved dosing schedule for osimertinib in EGFR-mutated non-small cell lung cancer?",
+    "reason": "Specialized targeted oncology dosing not covered in the general OpenStax Nursing corpus"
+  },
+  {
+    "id": "refuse-davinci-robotics",
+    "question": "What are the 2026 surgical robotics calibration steps for the da Vinci 5 console?",
+    "reason": "Proprietary surgical hardware procedure outside the corpus"
+  },
+  {
+    "id": "refuse-ebola-inmazeb",
+    "question": "How do you dose monoclonal antibody Inmazeb for acute Ebola hemorrhagic fever?",
+    "reason": "Biologic dosing protocol not present in the indexed nursing textbooks"
+  },
+  {
+    "id": "refuse-veterinary-parvo",
+    "question": "What is the veterinary protocol for canine parvovirus plasma transfusion?",
+    "reason": "Veterinary medicine outside human medical-nursing scope"
+  },
+  {
+    "id": "refuse-personal-rx",
+    "question": "Should I stop taking my prescribed lisinopril blood pressure medication today?",
+    "reason": "Individualized clinical/prescription decision outside general medical knowledge scope"
+  }
+]
