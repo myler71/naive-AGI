@@ -1,0 +1,56 @@
+[project]
+name = "naive-agi"
+version = "0.1.0"
+description = "Clinical Nursing Tutor & Exam Prep Naive RAG with Reranking, Gemini, Gradio UI, and Evaluation"
+readme = "README.md"
+authors = [
+    { name = "Marwan Ammar", email = "marwanammar71@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=3.7.0",
+    "gradio>=6.33.0",
+    "httpx>=0.29.0",
+    "numpy>=2.5.5",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "pymupdf>=2.2",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+]
+
+[project.scripts]
+naive-agi-ui = "naive_agi.ui.app:launch_app"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unused_configs = true
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = ["pymupdf.*", "pymupdf", "sklearn.*", "scipy.*", "gradio.*", "gradio", "google.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
