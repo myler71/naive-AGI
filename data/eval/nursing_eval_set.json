@@ -1,0 +1,86 @@
+[
+  {
+    "id": "ms-dka",
+    "question": "What are the clinical manifestations and nursing interventions for diabetic ketoacidosis (DKA)?",
+    "expected_book": "Medical-Surgical Nursing",
+    "expected_keywords": ["diabetic ketoacidosis", "hyperglycemia", "ketones", "insulin", "acidosis", "fluid"],
+    "min_keyword_hits": 2
+  },
+  {
+    "id": "ms-sepsis",
+    "question": "How do nurses recognize and manage sepsis and septic shock?",
+    "expected_book": "Medical-Surgical Nursing",
+    "expected_keywords": ["sepsis", "septic shock", "hypotension", "lactate", "antibiotics", "perfusion"],
+    "min_keyword_hits": 2
+  },
+  {
+    "id": "ms-stroke",
+    "question": "What are the warning signs and emergency nursing priorities for an ischemic stroke?",
+    "expected_book": "Medical-Surgical Nursing",
+    "expected_keywords": ["stroke", "ischemic", "cerebrovascular", "thrombolytic", "neurological", "ct"],
+    "min_keyword_hits": 2
+  },
+  {
+    "id": "ms-electrolytes",
+    "question": "What causes hyperkalemia and what cardiac monitoring or nursing care is required?",
+    "expected_book": "Medical-Surgical Nursing",
+    "expected_keywords": ["hyperkalemia", "potassium", "cardiac", "ecg", "dysrhythmia", "renal"],
+    "min_keyword_hits": 2
+  },
+  {
+    "id": "ms-copd",
+    "question": "What are the key pathophysiology features and oxygen therapy precautions in COPD?",
+    "expected_book": "Medical-Surgical Nursing",
+    "expected_keywords": ["copd", "airflow", "oxygen", "emphysema", "bronchitis", "dyspnea"],
+    "min_keyword_hits": 2
+  },
+  {
+    "id": "ms-hf",
+    "question": "How does left-sided heart failure present compared to right-sided heart failure?",
+    "expected_book": "Medical-Surgical Nursing",
+    "expected_keywords": ["heart failure", "pulmonary", "edema", "dyspnea", "left-sided", "ventricle"],
+    "min_keyword_hits": 2
+  },
+  {
+    "id": "pmh-schizophrenia",
+    "question": "What is the difference between positive and negative symptoms in schizophrenia spectrum disorder?",
+    "expected_book": "Psychiatric-Mental Health Nursing",
+    "expected_keywords": ["schizophrenia", "positive", "negative", "hallucinations", "delusions", "psychotic"],
+    "min_keyword_hits": 2
+  },
+  {
+    "id": "pmh-therapeutic-comm",
+    "question": "What are key principles of therapeutic communication and active listening in psychiatric nursing?",
+    "expected_book": "Psychiatric-Mental Health Nursing",
+    "expected_keywords": ["therapeutic", "communication", "listening", "empathy", "trust", "nurse"],
+    "min_keyword_hits": 2
+  },
+  {
+    "id": "pmh-suicide-risk",
+    "question": "How should a psychiatric nurse assess suicide risk and ensure patient safety?",
+    "expected_book": "Psychiatric-Mental Health Nursing",
+    "expected_keywords": ["suicide", "safety", "ideation", "assessment", "risk", "plan"],
+    "min_keyword_hits": 2
+  },
+  {
+    "id": "pmh-bipolar-lithium",
+    "question": "What nursing monitoring and toxicity signs are important for patients taking lithium for bipolar disorder?",
+    "expected_book": "Psychiatric-Mental Health Nursing",
+    "expected_keywords": ["lithium", "bipolar", "toxicity", "serum", "mania", "mood"],
+    "min_keyword_hits": 2
+  },
+  {
+    "id": "pmh-anxiety-ptsd",
+    "question": "What are the symptoms and therapeutic nursing interventions for PTSD and anxiety disorders?",
+    "expected_book": "Psychiatric-Mental Health Nursing",
+    "expected_keywords": ["ptsd", "trauma", "anxiety", "flashbacks", "stress", "intervention"],
+    "min_keyword_hits": 2
+  },
+  {
+    "id": "pmh-alcohol-withdrawal",
+    "question": "What are the manifestations and nursing management of alcohol withdrawal and delirium tremens?",
+    "expected_book": "Psychiatric-Mental Health Nursing",
+    "expected_keywords": ["alcohol", "withdrawal", "delirium", "tremors", "seizures", "benzodiazepines"],
+    "min_keyword_hits": 2
+  }
+]
